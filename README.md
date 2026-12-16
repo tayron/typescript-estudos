@@ -1,9 +1,9 @@
-# TYPE SCRIPT
+# TypeScript — Estudos
 
 
 [Willian Justen - Vídeo aula](https://www.youtube.com/watch?v=mRixno_uE2o&list=PLlAbYrWSYTiPanrzauGa7vMuve7_vnXG_&index=2)
 
-## Para copilar arquivos javascript
+## Para compilar arquivos TypeScript
 ```sh
 tsc --watch index.ts
 ```
